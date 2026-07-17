@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kareem Al-Farouq | Supply Chain Analyst Portfolio</title>
+    <meta name="description" content="Professional portfolio of Kareem Al-Farouq, a Supply Chain Analyst in Doha, Qatar. Improving supply visibility, inventory planning, and operational decisions.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Grid Texture Overlay -->
+    <div class="grid-texture"></div>
+
+    <!-- Header & Sticky Navigation -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="#" class="logo-link">
+                <div class="logo">
+                    <span class="logo-text">KF</span>
+                    <span class="logo-dot"></span>
+                </div>
+            </a>
+            
+            <button class="mobile-nav-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#education" class="nav-link">Certifications</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-cta-container">
+                    <a href="#contact" class="btn btn-secondary nav-cta" id="navResumeBtn">Download Resume</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="section-container hero-grid">
+                <div class="hero-content reveal">
+                    <div class="location-badge">
+                        <i data-lucide="map-pin" class="badge-icon"></i>
+                        <span>Doha, Qatar</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Kareem Al-Farouq
+                        <span class="hero-subtitle">Supply Chain Analyst</span>
+                    </h1>
+                    <p class="hero-tagline">
+                        Improving supply visibility, inventory planning, and operational decisions with clear, dependable analysis.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Analysis Work</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline" id="heroResumeBtn">
+                            <i data-lucide="download"></i>
+                            <span>Download Resume</span>
+                        </a>
+                    </div>
+                    
+                    <!-- Quick Stats -->
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number-wrapper">
+                                <span class="stat-number" data-target="6">0</span><span class="stat-plus">+</span>
+                            </div>
+                            <span class="stat-label">Years in supply chain & operations analytics</span>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number-wrapper">
+                                <span class="stat-number" data-target="14">0</span>
+                            </div>
+                            <span class="stat-label">Inventory & planning workflows optimized</span>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number-wrapper">
+                                <span class="stat-number" data-target="17">0</span><span class="stat-plus">%</span>
+                            </div>
+                            <span class="stat-label">Reduction in stock variance on supported programs</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual reveal">
+                    <div class="avatar-frame">
+                        <div class="frame-border"></div>
+                        <div class="frame-bg-glow"></div>
+                        <div class="avatar-image-container">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600&h=600" alt="Kareem Al-Farouq portrait" class="avatar-img">
+                        </div>
+                        <!-- Operational Motifs -->
+                        <div class="motif-card card-tr hover-float">
+                            <i data-lucide="trending-up" class="motif-icon text-amber"></i>
+                            <div class="motif-info">
+                                <span class="motif-title">Fill Rate</span>
+                                <span class="motif-value">98.4%</span>
+                            </div>
+                        </div>
+                        <div class="motif-card card-bl hover-float">
+                            <i data-lucide="package" class="motif-icon text-blue"></i>
+                            <div class="motif-info">
+                                <span class="motif-title">Safety Stock</span>
+                                <span class="motif-value">Optimized</span>
+                            </div>
+                        </div>
+                        <div class="motif-radar">
+                            <div class="radar-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-pretitle">Overview</span>
+                    <h2 class="section-title">About Kareem</h2>
+                    <div class="header-divider"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-bio reveal">
+                        <p class="lead-text">
+                            Kareem Al-Farouq is a supply chain analyst who helps teams improve inventory planning, track performance, and make better operational decisions.
+                        </p>
+                        <p>
+                            He works across demand analysis, reporting, and process visibility to support smoother movement of goods and stronger planning discipline. 
+                            His background centers on turning siloed operational data into clear, actionable reporting templates that align teams and prevent costly supply bottlenecks.
+                        </p>
+                        <p>
+                            His experience includes logistics reporting, stock reconciliation, vendor performance tracking, and operations support. Kareem is known for spotting inefficiencies, simplifying complex data into actionable insights, and helping cross-functional teams align around practical, metrics-driven improvements.
+                        </p>
+                    </div>
+                    <div class="about-strengths reveal">
+                        <div class="strengths-card">
+                            <h3 class="card-subtitle">Core Expertise</h3>
+                            <ul class="strengths-list">
+                                <li class="strength-item">
+                                    <div class="strength-icon-box">
+                                        <i data-lucide="package-search"></i>
+                                    </div>
+                                    <div class="strength-details">
+                                        <h4>Inventory analysis</h4>
+                                        <p>Auditing stock buffers, identifying slow-moving items, and minimizing carrying costs.</p>
+                                    </div>
+                                </li>
+                                <li class="strength-item">
+                                    <div class="strength-icon-box">
+                                        <i data-lucide="calendar-range"></i>
+                                    </div>
+                                    <div class="strength-details">
+                                        <h4>Demand planning support</h4>
+                                        <p>Analyzing historical sales trends and promotional schedules to forecast future SKU requirements.</p>
+                                    </div>
+                                </li>
+                                <li class="strength-item">
+                                    <div class="strength-icon-box">
+                                        <i data-lucide="bar-chart-3"></i>
+                                    </div>
+                                    <div class="strength-details">
+                                        <h4>Logistics reporting</h4>
+                                        <p>Developing recurring scorecards and operational metric dashboards for warehouse leads.</p>
+                                    </div>
+                                </li>
+                                <li class="strength-item">
+                                    <div class="strength-icon-box">
+                                        <i data-lucide="users"></i>
+                                    </div>
+                                    <div class="strength-details">
+                                        <h4>Vendor performance tracking</h4>
+                                        <p>Monitoring supplier lead times, delivery completeness (OTIF), and order accuracy rates.</p>
+                                    </div>
+                                </li>
+                                <li class="strength-item">
+                                    <div class="strength-icon-box">
+                                        <i data-lucide="git-commit"></i>
+                                    </div>
+                                    <div class="strength-details">
+                                        <h4>Process optimization</h4>
+                                        <p>Mapping materials handling routes to eliminate manual handoffs and reduce transport delay bottlenecks.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-pretitle">Competencies</span>
+                    <h2 class="section-title">Skills & Tools</h2>
+                    <div class="header-divider"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Core Tools -->
+                    <div class="skills-card tools-card reveal">
+                        <h3 class="skills-card-title">
+                            <i data-lucide="wrench" class="card-title-icon"></i>
+                            <span>Core Analytical Tools</span>
+                        </h3>
+                        <p class="skills-card-desc">Software packages and querying tools utilized in daily planning and reporting workflows.</p>
+                        
+                        <div class="tools-list">
+                            <div class="tool-item">
+                                <div class="tool-meta">
+                                    <span class="tool-name">Excel (Advanced Formulae, VBA)</span>
+                                    <span class="tool-percent">95%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 95%"></div></div>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-meta">
+                                    <span class="tool-name">SQL (Data Extraction & Aggregation)</span>
+                                    <span class="tool-percent">90%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 90%"></div></div>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-meta">
+                                    <span class="tool-name">Power BI (DAX, Power Query)</span>
+                                    <span class="tool-percent">88%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 88%"></div></div>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-meta">
+                                    <span class="tool-name">Tableau (Visualization & Storytelling)</span>
+                                    <span class="tool-percent">80%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 80%"></div></div>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-meta">
+                                    <span class="tool-name">Demand Forecasting Methodologies</span>
+                                    <span class="tool-percent">85%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-meta">
+                                    <span class="tool-name">Inventory Planning & Safety Stock Models</span>
+                                    <span class="tool-percent">87%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 87%"></div></div>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-meta">
+                                    <span class="tool-name">Logistics Reporting & Analytics</span>
+                                    <span class="tool-percent">92%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 92%"></div></div>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-meta">
+                                    <span class="tool-name">KPI Tracking & Dashboards</span>
+                                    <span class="tool-percent">94%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 94%"></div></div>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-meta">
+                                    <span class="tool-name">Data Reconciliation & Auditing</span>
+                                    <span class="tool-percent">90%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 90%"></div></div>
+                            </div>
+                            <div class="tool-item">
+                                <div class="tool-meta">
+                                    <span class="tool-name">Process Mapping & SOP Design</span>
+                                    <span class="tool-percent">83%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress-fill" style="width: 83%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Strengths Cards / Chips -->
+                    <div class="skills-card strengths-card reveal">
+                        <h3 class="skills-card-title">
+                            <i data-lucide="shield-check" class="card-title-icon"></i>
+                            <span>Strengths & Applications</span>
+                        </h3>
+                        <p class="skills-card-desc">Practical domains where Kareem applies analytical frameworks to resolve specific operations challenges.</p>
+                        
+                        <div class="strengths-grid-sub">
+                            <div class="strength-chip-card hover-lift">
+                                <div class="chip-header">
+                                    <i data-lucide="percent" class="chip-icon text-amber"></i>
+                                    <h4>Stock Variance Analysis</h4>
+                                </div>
+                                <p>Identifying causes of shrinkage, cycle-counting inaccuracies, and matching digital ledger balances with physical stock counts.</p>
+                            </div>
+                            <div class="strength-chip-card hover-lift">
+                                <div class="chip-header">
+                                    <i data-lucide="route" class="chip-icon text-blue"></i>
+                                    <h4>Route Efficiency Review</h4>
+                                </div>
+                                <p>Analyzing historical dispatch manifests and transit timestamps to establish optimized distribution routes.</p>
+                            </div>
+                            <div class="strength-chip-card hover-lift">
+                                <div class="chip-header">
+                                    <i data-lucide="refresh-cw" class="chip-icon text-amber"></i>
+                                    <h4>Replenishment Planning</h4>
+                                </div>
+                                <p>Configuring min-max levels and reorder parameters in warehousing software to ensure product availability.</p>
+                            </div>
+                            <div class="strength-chip-card hover-lift">
+                                <div class="chip-header">
+                                    <i data-lucide="layout-dashboard" class="chip-icon text-blue"></i>
+                                    <h4>Operations Dashboards</h4>
+                                </div>
+                                <p>Designing visual boards containing order pipelines, picking rates, and shipping delay warnings for supervisors.</p>
+                            </div>
+                            <div class="strength-chip-card hover-lift">
+                                <div class="chip-header">
+                                    <i data-lucide="award" class="chip-icon text-amber"></i>
+                                    <h4>Supplier Scorecards</h4>
+                                </div>
+                                <p>Evaluating vendor delivery timelines and rates of order correctness to facilitate sourcing negotiations.</p>
+                            </div>
+                            <div class="strength-chip-card hover-lift">
+                                <div class="chip-header">
+                                    <i data-lucide="line-chart" class="chip-icon text-blue"></i>
+                                    <h4>Trend Forecasting</h4>
+                                </div>
+                                <p>Isolating seasonality and promotional surges in sales records to generate projections for procurement leads.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-pretitle">Career Timeline</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                    <div class="header-divider"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Experience Item 1 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Feb 2022 – Present</div>
+                        <div class="timeline-content hover-lift">
+                            <div class="job-header">
+                                <div class="job-meta-left">
+                                    <h3 class="job-role">Supply Chain Analyst</h3>
+                                    <span class="job-company">DesertLink Logistics</span>
+                                </div>
+                                <div class="job-meta-right">
+                                    <span class="job-location">
+                                        <i data-lucide="map-pin"></i>
+                                        <span>Doha, Qatar</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <ul class="job-details">
+                                <li>Built weekly and monthly tracking dashboards for stock levels, replenishment lead times, and vendor service performance.</li>
+                                <li>Improved overall inventory visibility, contributing to a 17% reduction in stock variance across key high-value product categories.</li>
+                                <li>Collaborated closely with warehousing operations teams to identify bottlenecks in daily replenishment workflows and delivery dispatch flows.</li>
+                                <li>Supported regular supply chain planning reviews with concise data analysis and scenario-based logistics recommendations.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 2 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Jul 2018 – Jan 2022</div>
+                        <div class="timeline-content hover-lift">
+                            <div class="job-header">
+                                <div class="job-meta-left">
+                                    <h3 class="job-role">Operations Analyst</h3>
+                                    <span class="job-company">FalconBridge Distribution</span>
+                                </div>
+                                <div class="job-meta-right">
+                                    <span class="job-location">
+                                        <i data-lucide="map-pin"></i>
+                                        <span>Al Wakrah, Qatar</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <ul class="job-details">
+                                <li>Maintained daily logistics reports, outbound shipment summaries, and order status trackers for internal regional teams.</li>
+                                <li>Helped establish reporting consistency and standardized data capture across separate warehouse and local transport functions.</li>
+                                <li>Analyzed recurring carrier delays on primary transit corridors and supported corrective operational adjustments with detailed process mapping.</li>
+                                <li>Worked with floor supervisors to improve the accuracy and speed of daily operational updates input into the inventory system.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-pretitle">Portfolio</span>
+                    <h2 class="section-title">Featured Analysis Projects</h2>
+                    <div class="header-divider"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: StockSight Dashboard -->
+                    <div class="project-card reveal hover-lift" data-project="stocksight">
+                        <div class="project-img-container">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600&h=400" alt="StockSight Dashboard Mockup" class="project-img">
+                            <div class="project-overlay">
+                                <span class="btn btn-primary btn-sm">Explore Details</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="badge">Power BI</span>
+                                <span class="badge">Excel</span>
+                                <span class="badge">SQL</span>
+                            </div>
+                            <h3 class="project-title">StockSight Dashboard</h3>
+                            <p class="project-short-desc">
+                                Created an interactive, automated dashboard to track warehouse inventory levels, identify seasonal demand trends, and flag replenishment risks.
+                            </p>
+                            <div class="project-impact">
+                                <span class="impact-label">Impact:</span>
+                                <span class="impact-text">Improved visibility into low-stock risks and helped procurement teams act sooner.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: VendorScore Tracker -->
+                    <div class="project-card reveal hover-lift" data-project="vendorscore">
+                        <div class="project-img-container">
+                            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=600&h=400" alt="VendorScore Tracker Mockup" class="project-img">
+                            <div class="project-overlay">
+                                <span class="btn btn-primary btn-sm">Explore Details</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="badge">Tableau</span>
+                                <span class="badge">KPI Tracking</span>
+                                <span class="badge">Data Reconciliation</span>
+                            </div>
+                            <h3 class="project-title">VendorScore Tracker</h3>
+                            <p class="project-short-desc">
+                                Built a comprehensive supplier scorecard system evaluating logistics carriers on delivery timelines, order accuracy, and freight damage incidents.
+                            </p>
+                            <div class="project-impact">
+                                <span class="impact-label">Impact:</span>
+                                <span class="impact-text">Enabled clearer, data-backed vendor performance reviews and resolved persistent carrier delays.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: RouteFlow Analysis -->
+                    <div class="project-card reveal hover-lift" data-project="routeflow">
+                        <div class="project-img-container">
+                            <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&q=80&w=600&h=400" alt="RouteFlow Analysis Mockup" class="project-img">
+                            <div class="project-overlay">
+                                <span class="btn btn-primary btn-sm">Explore Details</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="badge">Excel</span>
+                                <span class="badge">Process Mapping</span>
+                                <span class="badge">Logistics Reporting</span>
+                            </div>
+                            <h3 class="project-title">RouteFlow Analysis</h3>
+                            <p class="project-short-desc">
+                                Conducted detailed route efficiency audits across local delivery dispatch maps, isolating recurring delay points in urban transit links.
+                            </p>
+                            <div class="project-impact">
+                                <span class="impact-label">Impact:</span>
+                                <span class="impact-text">Contributed to core updates in dispatch routing schedules and warehouse picking queues.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications / Education Section -->
+        <section id="education" class="edu-cert-section">
+            <div class="section-container">
+                <div class="edu-cert-grid">
+                    <!-- Education -->
+                    <div class="edu-card reveal">
+                        <div class="card-header-with-icon">
+                            <i data-lucide="graduation-cap" class="header-icon text-blue"></i>
+                            <h3 class="card-title">Education</h3>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-meta">
+                                <h4 class="edu-degree">B.Sc. in Business Logistics</h4>
+                                <span class="edu-date">Graduated</span>
+                            </div>
+                            <span class="edu-school">Qatar University</span>
+                            <p class="edu-desc">Core coursework in distribution planning, supply operations management, procurement methods, and quantitative modeling.</p>
+                        </div>
+                    </div>
+
+                    <!-- Certifications -->
+                    <div class="cert-card reveal">
+                        <div class="card-header-with-icon">
+                            <i data-lucide="award" class="header-icon text-amber"></i>
+                            <h3 class="card-title">Professional Credentials</h3>
+                        </div>
+                        <div class="cert-list">
+                            <div class="cert-item hover-lift">
+                                <div class="cert-logo-placeholder">APICS</div>
+                                <div class="cert-details">
+                                    <h4 class="cert-name">APICS Supply Chain Planning Certificate</h4>
+                                    <span class="cert-issuer">ASCM (Association for Supply Chain Management)</span>
+                                </div>
+                            </div>
+                            <div class="cert-item hover-lift">
+                                <div class="cert-logo-placeholder yellow-belt">LSS</div>
+                                <div class="cert-details">
+                                    <h4 class="cert-name">Lean Six Sigma Yellow Belt</h4>
+                                    <span class="cert-issuer">Process Improvement Frameworks</span>
+                                </div>
+                            </div>
+                            <div class="cert-item hover-lift">
+                                <div class="cert-logo-placeholder microsoft">MS</div>
+                                <div class="cert-details">
+                                    <h4 class="cert-name">Power BI Data Analyst Associate</h4>
+                                    <span class="cert-issuer">Microsoft Certified (PL-300)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials / Highlights Section -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-pretitle">Recognition</span>
+                    <h2 class="section-title">Colleague Testimonials & Highlights</h2>
+                    <div class="header-divider"></div>
+                </div>
+
+                <div class="testimonials-grid">
+                    <!-- Testimonials -->
+                    <div class="testimonials-list reveal">
+                        <div class="testimonial-card hover-lift">
+                            <div class="quote-icon">“</div>
+                            <p class="quote-text">
+                                Kareem’s reporting is practical, clear, and directly useful for operations teams. He has a unique ability to bridge the gap between complex database queries and concrete floor workflows.
+                            </p>
+                            <div class="quote-author">
+                                <div class="author-avatar">LM</div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Logistics Manager</h4>
+                                    <span class="author-role">DesertLink Logistics (Fictional Company)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card hover-lift">
+                            <div class="quote-icon">“</div>
+                            <p class="quote-text">
+                                He brings strong analytical thinking to supply chain problems without overcomplicating the process. His reorder logic maps saved our procurement team valuable lead time.
+                            </p>
+                            <div class="quote-author">
+                                <div class="author-avatar">PL</div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Planning Lead</h4>
+                                    <span class="author-role">FalconBridge Distribution (Fictional Company)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Highlights -->
+                    <div class="highlights-box reveal">
+                        <h3 class="highlights-title">Operational Core Strengths</h3>
+                        <ul class="highlights-list">
+                            <li class="highlight-item">
+                                <i data-lucide="check-circle" class="highlight-icon text-amber"></i>
+                                <div class="highlight-text">
+                                    <h4>Strong operational insight & reporting discipline</h4>
+                                    <p>Committed to setting up clean, automated daily and weekly metrics dashboards that reduce manual compilation effort.</p>
+                                </div>
+                            </li>
+                            <li class="highlight-item">
+                                <i data-lucide="check-circle" class="highlight-icon text-blue"></i>
+                                <div class="highlight-text">
+                                    <h4>Cross-functional team collaborator</h4>
+                                    <p>Equally comfortable discussing SQL schemas with IT, analyzing stock buffers with planning leads, or visiting warehouse floors to align with forklift operators.</p>
+                                </div>
+                            </li>
+                            <li class="highlight-item">
+                                <i data-lucide="check-circle" class="highlight-icon text-amber"></i>
+                                <div class="highlight-text">
+                                    <h4>Focus on clarity, efficiency & metrics</h4>
+                                    <p>Delivers clean, actionable charts and models designed for decision-making support rather than cluttered reports that confuse stakeholders.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <span class="section-pretitle">Get In Touch</span>
+                    <h2 class="section-title">Discuss Operations Needs</h2>
+                    <div class="header-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Details -->
+                    <div class="contact-info reveal">
+                        <h3 class="info-title">Let's Connect</h3>
+                        <p class="info-desc">
+                            Looking to streamline inventory buffers, establish OTIF dashboard tracking, or analyze routing patterns? Drop a message, and let's optimize your operations together.
+                        </p>
+                        
+                        <div class="info-links">
+                            <a href="mailto:kareem.al-farouq@fictionaldomain.com" class="info-link-item hover-lift">
+                                <div class="info-icon-box">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="info-details">
+                                    <span class="info-label">Email Address</span>
+                                    <span class="info-value">kareem.al-farouq@fictionaldomain.com</span>
+                                </div>
+                            </a>
+
+                            <a href="https://linkedin.com/in/kareem-al-farouq-demo" target="_blank" rel="noopener noreferrer" class="info-link-item hover-lift">
+                                <div class="info-icon-box">
+                                    <i data-lucide="linkedin"></i>
+                                </div>
+                                <div class="info-details">
+                                    <span class="info-label">LinkedIn Profile</span>
+                                    <span class="info-value">linkedin.com/in/kareem-al-farouq-demo</span>
+                                </div>
+                            </a>
+
+                            <a href="#" class="info-link-item hover-lift">
+                                <div class="info-icon-box">
+                                    <i data-lucide="globe"></i>
+                                </div>
+                                <div class="info-details">
+                                    <span class="info-label">Portfolio Site</span>
+                                    <span class="info-value">kareemalfarouq.ops/demo</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container reveal">
+                        <form id="contactForm" class="contact-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="fullName">Full Name <span class="required">*</span></label>
+                                    <input type="text" id="fullName" name="fullName" placeholder="Jane Doe" required>
+                                    <span class="error-msg" id="nameError">Name is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address <span class="required">*</span></label>
+                                    <input type="email" id="email" name="email" placeholder="jane@company.com" required>
+                                    <span class="error-msg" id="emailError">Please enter a valid email address</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company</label>
+                                <input type="text" id="company" name="company" placeholder="Logistics Corp">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message <span class="required">*</span></label>
+                                <textarea id="message" name="message" rows="5" placeholder="Let's talk about replenishment optimization..." required></textarea>
+                                <span class="error-msg" id="messageError">Message is required</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block form-submit-btn">
+                                <span>Discuss Operations Needs</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                        </form>
+                        <div id="formSuccess" class="form-success-alert" aria-live="polite">
+                            <i data-lucide="check-circle" class="success-icon"></i>
+                            <div class="success-text">
+                                <h4>Message Sent Successfully!</h4>
+                                <p>Thank you for reaching out, Kareem. Your message has been simulated. He will respond within 24 business hours.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-logo">KF</span>
+                    <p class="footer-tagline">Structured supply chain planning and logistics data optimization.</p>
+                </div>
+                <div class="footer-nav">
+                    <ul class="footer-nav-list">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#education">Certifications</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Kareem Al-Farouq. All rights reserved.</p>
+                <p class="disclaimer">Fictional demo portfolio website for showcase purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal Dialog -->
+    <div id="projectModal" class="modal-overlay" aria-hidden="true" role="dialog">
+        <div class="modal-box">
+            <button class="modal-close-btn" aria-label="Close details dialog">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-body-content">
+                <!-- Dynamic Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Resume Viewer/Print Simulation Modal -->
+    <div id="resumeModal" class="modal-overlay" aria-hidden="true" role="dialog">
+        <div class="modal-box resume-modal-box">
+            <button class="modal-close-btn" aria-label="Close resume dialog">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="resume-modal-actions">
+                <button class="btn btn-primary btn-sm" onclick="window.print()">
+                    <i data-lucide="printer"></i>
+                    <span>Print Resume / Save as PDF</span>
+                </button>
+            </div>
+            <div class="resume-printable-area" id="resumePrintArea">
+                <!-- Resume structure for clean print layout -->
+                <div class="resume-sheet">
+                    <div class="resume-header">
+                        <h1>Kareem Al-Farouq</h1>
+                        <h2>Supply Chain Analyst</h2>
+                        <div class="resume-contact-grid">
+                            <span><i data-lucide="map-pin"></i> Doha, Qatar</span>
+                            <span><i data-lucide="mail"></i> kareem.al-farouq@fictionaldomain.com</span>
+                            <span><i data-lucide="linkedin"></i> linkedin.com/in/kareem-al-farouq-demo</span>
+                            <span><i data-lucide="globe"></i> kareemalfarouq.ops/demo</span>
+                        </div>
+                    </div>
+                    <hr class="resume-hr">
+                    
+                    <div class="resume-section">
+                        <h3>Professional Summary</h3>
+                        <p>Results-driven Supply Chain Analyst with 6+ years of experience across operations and inventory planning. Skilled in developing Power BI/Tableau tracking dashboards, resolving stock variance issues, optimizing safety stocks, and automating vendor scorecards. Known for translating data into actionable floor-level execution improvements.</p>
+                    </div>
+
+                    <div class="resume-section">
+                        <h3>Core Strengths</h3>
+                        <p class="resume-strengths-tags">Inventory Analysis • Demand Planning Support • Logistics Reporting • Vendor Performance Tracking • Process Optimization • SQL Database Queries • Excel Advanced VBA • KPI Tracking & Dashboards</p>
+                    </div>
+
+                    <div class="resume-section">
+                        <h3>Professional Experience</h3>
+                        
+                        <div class="resume-exp-item">
+                            <div class="resume-exp-meta">
+                                <strong>Supply Chain Analyst</strong> | DesertLink Logistics
+                                <span class="resume-exp-date">Feb 2022 – Present | Doha, Qatar</span>
+                            </div>
+                            <ul>
+                                <li>Built weekly and monthly tracking dashboards for stock levels, lead times, and vendor metrics.</li>
+                                <li>Helped reduce stock variance by 17% across key product lines by enhancing cycle count audit frequencies.</li>
+                                <li>Collaborated with warehouse operations to map picking queues and resolve dispatch buffer shortages.</li>
+                                <li>Provided data-driven scenario analysis to support monthly replenishment planning boards.</li>
+                            </ul>
+                        </div>
+
+                        <div class="resume-exp-item">
+                            <div class="resume-exp-meta">
+                                <strong>Operations Analyst</strong> | FalconBridge Distribution
+                                <span class="resume-exp-date">Jul 2018 – Jan 2022 | Al Wakrah, Qatar</span>
+                            </div>
+                            <ul>
+                                <li>Maintained daily logistics reports, transit metrics, and outbound shipment trackers.</li>
+                                <li>Harmonized data entry formats across separate distribution terminals to establish regional reporting standards.</li>
+                                <li>Investigated recurrent transit delays on key corridors using process mapping audits.</li>
+                                <li>Assisted floor supervisors with training and QA updates for real-time inventory registrations.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="resume-section">
+                        <h3>Education</h3>
+                        <div class="resume-edu-item">
+                            <strong>B.Sc. in Business Logistics</strong> | Qatar University
+                        </div>
+                    </div>
+
+                    <div class="resume-section">
+                        <h3>Certifications</h3>
+                        <p class="resume-cert-line">APICS Supply Chain Planning Certificate • Lean Six Sigma Yellow Belt • Power BI Data Analyst Associate (Microsoft Certified)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lucide Icons CDN and Script -->
+    <script src="https://unpkg.com/lucide@0.344.0/dist/umd/lucide.min.js"></script>
+    <!-- Custom JS logic -->
+    <script src="app.js"></script>
+</body>
+</html>
